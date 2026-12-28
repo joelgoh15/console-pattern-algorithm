@@ -1,18 +1,24 @@
-## Introduction
-Algorithm write out for various patterns done in console app.
+## About
+<p>Algorithm write out for various patterns done in console app. </p>
 
-Patterns includes checkerboard, triangles, rectangle, square, square, diamond shape patterns and christmas tree pattern.
+<p>Patterns includes checkerboard, triangles, rectangle, square, square, diamond shape patterns and christmas tree pattern.</p>
 
-## Technical Details
 <p>
-  1. Technology stacks and approach used:
+  Technology stacks and approach used:
   <ul>
-        <ul>
-          <li>.Net Framework 4.6</li>
-          <li>Console Application</li>
-          <li>C#</li>
-          <li>OOP Concept</li>
-        </ul>
-      </ul>
+    <li>.Net Framework 4.6</li>
+    <li>Console Application</li>
+    <li>C#</li>
+    <li>OOP Concept</li>
+  </ul> 
+</p>
+
+<p>
+  How to run application:
+  <ol>
+    <li>Microsoft Visual Studio 2022 IDE.</li>
+    <li>Double click "ConsoleAppPatternAlgorithm3.sln" to open project.</li>
+    <li>Select "Start" button.</li>
+  </ol>
 </p>
 
