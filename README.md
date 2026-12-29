@@ -18,7 +18,7 @@
   <ol>
     <li>Microsoft Visual Studio 2022 IDE.</li>
     <li>Double click "ConsoleAppPatternAlgorithm3.sln" to open project.</li>
-    <li>Select "Start" button.</li>
+    <li>Select "Start" button (optionally press the F5 button on keyboard).</li>
   </ol>
 </p>
 
