@@ -1,7 +1,7 @@
 ## About
 <p>Algorithm write out for various patterns done in console app. </p>
 
-<p>Patterns includes checkerboard, triangles, rectangle, square, square, diamond shape patterns and christmas tree pattern.</p>
+<p>Patterns includes checkerboard, triangles, rectangle, square, diamond shape patterns and christmas tree pattern.</p>
 
 <p>
   Technology stacks and approach used:
