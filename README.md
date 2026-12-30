@@ -9,7 +9,7 @@
     <li>C#</li>
     <li>OOP Concept</li>
     <li>Console Application</li>
-    <li>.Net Framework 4.6</li>
+    <li>.NET Framework 4.6</li>
   </ul> 
 </p>
 
